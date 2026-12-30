@@ -1,7 +1,12 @@
 # VerBlast
-# VerBlast
 
-VerBlast is a vibrant, casual block puzzle game built with the Godot Engine. Designed for vertical mobile screens, it combines classic 8×8 grid mechanics with bright 3D-style blocks, satisfying visual effects, and a relaxing music-box soundtrack.
+VerBlast is a vibrant, casual block puzzle game built with the Godot Engine, available for **Windows, Android, and Linux**. It combines classic 8×8 grid mechanics with bright 3D-style blocks, satisfying visual effects, and a relaxing music-box soundtrack.
+
+## Supported Platforms
+
+- **Android** (Portrait mode, touch controls)
+- **Windows** (Mouse drag-and-drop controls)
+- **Linux** (Mouse drag-and-drop controls)
 
 ## Features
 
@@ -10,7 +15,7 @@ VerBlast is a vibrant, casual block puzzle game built with the Godot Engine. Des
 - **High Score System:** Automatically saves your best score and tracks your top 10 scores locally.
 - **10 Languages Supported:** Play in Turkish, English, German, Italian, French, Indonesian, Spanish, Portuguese, Russian, and Japanese via the Settings menu.
 - **Relaxing Audio:** Built-in looping background music, sound effects, and vibration toggles.
-- **Mobile Ready:** Locked to portrait orientation (720×1280) with both touch and mouse drag-and-drop support.
+- **Cross-Platform Ready:** Optimized portrait layout (720×1280) with smooth touch and mouse drag-and-drop support.
 
 ## How to Play
 
